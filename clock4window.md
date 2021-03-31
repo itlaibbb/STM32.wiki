@@ -8,4 +8,11 @@
 * PB4 - не использовать
 * PB5 - SPI_MOSI - DS
 * PB6 - ST_CP
-* PB7 - ^OE
+* PA3 - B-1A -
+* PA4 - B-1B - 
+* PA5 - A-1A - 1-й  куллер рекуператора 
+* PA6 - A-1B - 2-й  куллер рекуператора 
+* PB0 - KEY1
+* PB1 - KEY2
+* PB10 - KEY3
+* PB11 - KEY4
